@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-03
+
 ### Added
 
 - Cielo Home cloud integration: air conditioners and thermostats of a Cielo account (power, mode, target temperature, fan speed, temperature, humidity), refreshed at a configurable interval.
@@ -21,4 +23,5 @@ the notes of the version's GitHub Release.
 
 - The template's demo devices, weather provider, scenes and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-cielo-home/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-cielo-home/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-cielo-home/releases/tag/v1.1.0
