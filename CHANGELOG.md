@@ -12,6 +12,13 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Cielo Home integration, created from the Gladys JavaScript template.
+- Cielo Home cloud integration: air conditioners and thermostats of a Cielo account (power, mode, target temperature, fan speed, temperature, humidity), refreshed at a configurable interval.
+- Scene triggers `mode_changed` and `connection_lost`, scene actions `set_ac` and `refresh_devices`, and the `ac_status` dashboard widget.
+- Configuration: API key (secret), refresh interval, and a "Test the connection" action.
+- Manifest texts and documentation in English, French, German and Spanish; cover image.
+
+### Removed
+
+- The template's demo devices, weather provider, scenes and widget.
 
 [Unreleased]: https://github.com/gboulvin/gladys-cielo-home/commits/main
