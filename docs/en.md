@@ -1,6 +1,6 @@
 # Cielo Home
 
-Cielo Home (Breez) air conditioner controllers: mode, setpoint, fan, temperature
+Cielo Home (Breez) air conditioners: mode, setpoint, fan and temperature, through the Cielo cloud.
 
 ## Installation
 
@@ -10,11 +10,19 @@ Cielo Home (Breez) air conditioner controllers: mode, setpoint, fan, temperature
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+Generate an API key in the [Cielo web portal](https://home.cielowigle.com): open the menu, then the **Home Assistant** section, and copy the key (a key works once; a new one requires revoking the old one). Paste it in the **API key** field of the integration, then save. **Refresh interval** sets how often the cloud is read (60 s minimum, 120 s by default). The **Test the connection** button checks the key.
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+Run a scan: each Cielo device (Breez Max, Breez Edge Pro, thermostats) shows up with power, mode, target temperature, fan speed, temperature and humidity. Manual changes made in the Cielo app or with the remote are picked up at the next refresh. The integration only uses the Cielo cloud.
+
+## Scenes and dashboards
+
+**Triggers:** _Mode changed_ and _Device offline_, with a device filter.
+
+**Actions:** _Control an air conditioner_ (power, mode, setpoint, fan: empty fields stay unchanged) and _Refresh the air conditioners_.
+
+**Widget:** _Air conditioners_ shows temperature, setpoint and mode of each unit, with a power button.
 
 ## Help
 

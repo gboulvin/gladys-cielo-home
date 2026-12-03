@@ -1,6 +1,6 @@
 # Cielo Home
 
-Cielo Home-Integration für Gladys Assistant.
+Cielo Home (Breez) Klimaanlagen: Modus, Sollwert, Lüfter und Temperatur, über die Cielo-Cloud.
 
 ## Installation
 
@@ -10,12 +10,20 @@ Cielo Home-Integration für Gladys Assistant.
 
 ## Konfiguration
 
-Öffnen Sie den Reiter **Konfiguration** der Integration und füllen Sie die angeforderten Felder aus. Jedes Feld wird direkt auf dem Bildschirm erklärt. Speichern Sie: Die Integration verbindet sich und zeigt ihren Status an.
+Erzeugen Sie einen API-Schlüssel im [Cielo-Webportal](https://home.cielowigle.com): Menü öffnen, Bereich **Home Assistant** wählen und den Schlüssel kopieren (ein Schlüssel gilt nur einmal; für einen neuen muss der alte widerrufen werden). Fügen Sie ihn in das Feld **API-Schlüssel** der Integration ein und speichern Sie. **Aktualisierungsintervall** legt fest, wie oft die Cloud gelesen wird (mindestens 60 s, standardmäßig 120 s). Die Schaltfläche **Verbindung testen** prüft den Schlüssel.
 
 ## Verwendung
 
-Die von der Integration gefundenen Geräte erscheinen in Gladys. Sie können sie zu Ihren Dashboards hinzufügen und in Ihren Szenen verwenden.
+Starten Sie eine Suche: Jedes Cielo-Gerät (Breez Max, Breez Edge Pro, Thermostate) erscheint mit Ein/Aus, Modus, Zieltemperatur, Lüfter, Temperatur und Luftfeuchtigkeit. Änderungen in der Cielo-App oder per Fernbedienung werden bei der nächsten Aktualisierung übernommen. Die Integration nutzt nur die Cielo-Cloud.
+
+## Szenen und Dashboards
+
+**Auslöser:** _Modus geändert_ und _Gerät offline_, mit Gerätefilter.
+
+**Aktionen:** _Klimaanlage steuern_ (Betrieb, Modus, Sollwert, Lüfter: leere Felder bleiben unverändert) und _Klimaanlagen aktualisieren_.
+
+**Widget:** _Klimaanlagen_ zeigt Temperatur, Sollwert und Modus jeder Anlage, mit Ein/Aus-Taste.
 
 ## Hilfe
 
-Eine Frage oder ein Problem? Fragen Sie im [Forum der Gladys-Community](https://community.gladysassistant.com) oder eröffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-cielo-home/issues).
+Eine Frage oder ein Problem? Fragen Sie im [Gladys-Community-Forum](https://community.gladysassistant.com) oder öffnen Sie ein Issue im [GitHub-Repository](https://github.com/gboulvin/gladys-cielo-home/issues).
